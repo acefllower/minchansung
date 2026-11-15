@@ -72,8 +72,10 @@
 }
 
 .filtering .filters #leave_filters {
-  background: #2b2622;
-  color: #d8cbb0;
+  background: transparent !important;
+  color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 #main a {
@@ -471,14 +473,6 @@ div.dynamic,
   font-weight: bold;
 }
 
-.javascript {
-  background: #21130A;
-}
-
-#main {
-  font-size: 16px;
-}
-
 a.tag[href*="Bang%20Chan"],
 a.tag[href*="Bang%20Chanhun"] {
   display: inline-wrap;
@@ -497,4 +491,8 @@ a.tag[href*="Lee%20Know"]::before {
 a.tag[href*="Han%20Jisung"]::before,
 a.tag[href*="Han%20-%20Character"]::before {
   content: "🐿️";
+}
+
+.javascript {
+  background: #21130A;
 }
