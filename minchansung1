@@ -2,9 +2,7 @@
   background-image: url("https://64.media.tumblr.com/ef2dd9c6ab57d6bf3d17674d3a41406a/358f47e5cdd45c60-19/s1280x1920/c6ffcbcdd4fdc01414e730c42c8df007b5e34182.png");
   background-repeat: no-repeat;
   background-position: center 0%;
-  background-size: cover;
-  min-height: 160px;
-  box-shadow: 0 0 4px #000;
+  background-size: contain;
 }
 
 #header {
