@@ -1,0 +1,725 @@
+#header {
+  background-image: url("https://64.media.tumblr.com/ef2dd9c6ab57d6bf3d17674d3a41406a/358f47e5cdd45c60-19/s1280x1920/c6ffcbcdd4fdc01414e730c42c8df007b5e34182.png");
+  background-repeat: no-repeat;
+  background-position: center 0%;
+  background-size: contain;
+}
+
+#header {
+  position: relative;
+}
+
+#header .primary {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 0px;
+}
+
+#outer.wrapper {
+  background: #241A15;
+  background-image: url("https://64.media.tumblr.com/9136dff8a4b30a32cc7fdcbe94deea9a/358f47e5cdd45c60-f4/s1280x1920/acb8d24776052fc86a2a88af1d5e344041c93ebe.png");
+  background-size: 16% auto;
+  background-repeat: repeat;
+  background-position: center top;
+  color: #E8D5C3;
+}
+
+#inner.wrapper {
+  margin: 0em 4%;
+}
+
+#main,
+#inner.wrapper,
+.listbox .index,
+.work.own,
+.thread .even {
+  background: #17110E;
+}
+
+#main .heading {
+  color: #E8D5C3 !important;
+}
+
+#header .heading {
+  height: 15em;
+  margin-left: 0;
+  position: relative;
+  left: -40px;
+}
+
+#header .primary {
+  background: #30231C;
+}
+
+#header .logo,
+#header .heading sup {
+  visibility: hidden;
+}
+
+#header .heading a {
+  color: #E8D5C3;
+  margin-left: 0;
+}
+
+.event .userstuff {
+  background: #49362B;
+  border: 1px solid #765640;
+}
+
+.filtering .filters #leave_filters {
+  background: transparent !important;
+  color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#main a {
+  color: #E8D5C3;
+}
+
+#greeting a.dropdown-toggle,
+#header .actions a {
+  color: #E8D5C3 !important;
+}
+
+#greeting .menu,
+#header .dropdown .menu,
+#header .dropdown:hover a {
+  background: #30231C;
+}
+
+span.submit.actions input.button {
+  display: none;
+}
+
+#greeting img.icon {
+  display: none;
+}
+
+#header #search .text,
+.search [role="tooltip"] {
+  background: #30231C;
+  color: #E8D5C3 !important;
+  border: 1px solid #30231C;
+}
+
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: #30231C !important;
+  border: none;
+  color: #E8D5C3;
+}
+
+#header #search .text {
+  width: 5em;
+}
+
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.kudos_error,
+.alert.flash,
+.comment {
+  color: #E8D5C3;
+  background: #30231C;
+  border: none;
+}
+
+.notice a,
+.comment_notice a,
+.kudos_notice a,
+ul.notes a,
+.caution a,
+.error a,
+.comment_error a,
+.kudos_error a,
+.alert.flash a {
+  color: #E8D5C3;
+  font-weight: bold;
+}
+
+.splash .module h3 {
+  color: #E8D5C3;
+  border-bottom: 2px solid #765640;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a,
+.splash .favorite li:nth-of-type(2n+2) a {
+  color: #E8D5C3;
+  background: #30231C;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a:hover,
+.splash .favorite li:nth-of-type(2n+2) a:hover {
+  color: #E8D5C3;
+  font-weight: bold;
+  font-variant: small-caps;
+  background: #3A2B23;
+}
+
+#footer {
+  background: #30231C;
+  color: #E8D5C3;
+  border-top: 3px solid #765640;
+}
+
+#footer a,
+#footer .heading {
+  color: #E8D5C3;
+}
+
+.actions a,
+.actions a:focus,
+.actions input:focus,
+.action:focus,
+.actions button,
+.actions li input,
+.actions li input[type="submit"],
+input[type="submit"],
+.actions li label,
+ul.navigation.actions li a,
+.action:link,
+.actions a:link {
+  background: #3A2B23;
+  border: 1px solid #765640;
+  color: #E8D5C3;
+  border-radius: 5px;
+}
+
+.current,
+#dashboard .current {
+  background: #30231C !important;
+  color: #E8D5C3 !important;
+  border-radius: 5px;
+}
+
+#dashboard.own {
+  border-top: 5px solid #765640;
+  border-bottom: 5px solid #765640;
+}
+
+#dashboard a:hover {
+  background: #30231C;
+  color: #E8D5C3 !important;
+}
+
+#dashboard a {
+  color: #E8D5C3;
+}
+
+dl.meta {
+  border: 1px solid #765640;
+}
+
+.listbox .index,
+.listbox,
+fieldset fieldset.listbox {
+  background: #30231C;
+}
+
+form dl,
+fieldset,
+fieldset fieldset,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff,
+input,
+select,
+select:focus,
+textarea,
+span.symbol.question,
+.own {
+  background: #30231C !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #765640;
+}
+
+.autocomplete li.added,
+.post .meta dd ul li.added,
+label,
+label.required {
+  color: #E8D5C3;
+}
+
+span.delete {
+  background: #30231C;
+}
+
+span.delete a {
+  color: #E8D5C3;
+  font-weight: bold;
+}
+
+.delete a,
+span.delete {
+  box-shadow: -1px -1px 2px rgba(232,213,195,.18);
+}
+
+.ui-sortable li,
+.dynamic form,
+div.dynamic {
+  background: #30231C;
+  border: 1px solid #765640;
+}
+
+.dropdown {
+  background: #30231C;
+}
+
+form.verbose legend,
+.verbose form legend {
+  background: #30231C;
+  color: #E8D5C3;
+}
+
+li.blurb {
+  border: 1px solid #765640;
+}
+
+.draft {
+  background: #30231C;
+  color: #E8D5C3;
+}
+
+#header h2,
+.draft .wrapper {
+  background: #30231C;
+  border: 1px solid #765640;
+}
+
+#stat_chart svg {
+  filter: invert(90%) sepia(80%) brightness(65%) hue-rotate(5deg) saturate(90%);
+}
+
+.reading h4.viewed,
+dl.index dd,
+table,
+th,
+dt.child {
+  background: #30231C;
+}
+
+#modal,
+span.replied {
+  background: #30231C;
+  color: #E8D5C3;
+  border: 2px solid #765640;
+}
+
+.thread .even {
+  background: #3A2B23;
+}
+
+.unread,
+span.unread {
+  background: #30231C;
+  color: #E8D5C3;
+}
+
+.relationships .tag,
+.work .relationships a.tag,
+dd.relationship.tags a {
+  background: none;
+  color: #C49A78 !important;
+  font-weight: bold;
+}
+
+.blurb h4 a:visited {
+  color: #C49A78 !important;
+}
+
+#main a:hover {
+  background: #30231C;
+  color: #E8D5C3;
+}
+
+.statistics .index li:nth-of-type(2n) {
+  background: #30231C;
+}
+
+#header #search .text,
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: #30231C !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #8B684F;
+}
+
+h4.heading.byline {
+  background: #30231C;
+  color: #E8D5C3;
+}
+
+#header form.search input[type="submit"] {
+  display: none !important;
+}
+
+#dashboard {
+  border: none !important;
+}
+
+#dashboard,
+#dashboard .primary,
+#dashboard .navigation {
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+#header .actions a:hover,
+#header .actions a:focus,
+#header .dropdown:hover a,
+#header .open a,
+#header .menu,
+#small_login,
+.group.listbox,
+fieldset fieldset.listbox,
+form blockquote.userstuff,
+input:focus,
+textarea:focus,
+li.relationships a,
+.group.listbox .index,
+.dashboard fieldset fieldset.listbox .index,
+#dashboard a:hover,
+th,
+#dashboard .secondary,
+.secondary,
+.work.navigation .download,
+.javascript .work.navigation .download .secondary,
+.thread .even,
+.ui-datepicker tr:hover {
+  background: #30231C;
+}
+
+#header a:visited,
+#header .primary .open a,
+#header .primary .dropdown:hover a,
+#header .primary .dropdown a:focus,
+#header #search input:focus,
+#header #search input:hover,
+#dashboard a,
+#dashboard span,
+#dashboard .current,
+.heading,
+.group .heading,
+.filters dt a:hover {
+  color: #E8D5C3;
+}
+
+body,
+.group,
+.group .group,
+.region,
+.flash,
+fieldset,
+fieldset fieldset ul,
+form dl,
+textarea,
+#main .verbose legend,
+.verbose fieldset,
+.notice,
+ul.notes,
+input,
+textarea,
+table,
+th,
+td:hover,
+tr:hover,
+.symbol .question:hover,
+#modal,
+.ui-sortable li,
+.required .autocomplete,
+.autocomplete .notice,
+.system .intro,
+.comment_error,
+.kudos_error,
+div.dynamic,
+.dynamic form,
+#ui-datepicker-div,
+.ui-datepicker table,
+.annotation {
+  box-shadow: none;
+}
+
+.dashboard > .group {
+  border: none;
+}
+
+.dashboard .group .group {
+  border: 0.1px solid #8B684F !important;
+}
+
+#header .primary {
+  flex-wrap: wrap;
+}
+
+.filters .expander {
+  color: #E8D5C3 !important;
+  font-weight: bold;
+}
+
+a.tag[href*="Bang%20Chan"],
+a.tag[href*="Bang%20Chanhun"] {
+  display: inline-wrap;
+}
+
+a.tag[href*="Bang%20Chan"]::before,
+a.tag[href*="Bang%20Chanhun"]::before {
+  content: "🐺 ";
+}
+
+a.tag[href*="Lee%20Minho"]::before,
+a.tag[href*="Lee%20Know"]::before {
+  content: "🐱 ";
+}
+
+a.tag[href*="Han%20Jisung"]::before,
+a.tag[href*="Han%20-%20Character"]::before {
+  content: "🐿️ ";
+}
+
+.javascript {
+  background: #17110E;
+}
+
+#footer a[href*="skin_id"],
+#footer a[href*="skin"],
+#footer a[href*="default"],
+#footer a[href*="reversi"],
+#footer a[href*="snow"],
+#footer a[href*="low-vision"],
+#footer a[href*="low_vision"] {
+  color: #E8D5C3 !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+#footer .module.group form.button_to button,
+#footer .module.group form.button_to button:hover,
+#footer .module.group form.button_to button:focus,
+#footer .module.group form.button_to button:active {
+  color: #E8D5C3 !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+.bookmark,
+li.bookmark,
+.bookmark.blurb,
+#bookmark-form,
+#bookmark-form fieldset,
+#bookmark-form .wrapper,
+.bookmark .userstuff,
+.bookmark .meta {
+  background-color: #30231C !important;
+  border-color: #765640 !important;
+  color: #E8D5C3 !important;
+  box-shadow: none !important;
+}
+
+.bookmark,
+li.bookmark,
+#bookmark-form,
+#bookmark-form fieldset {
+  outline: none !important;
+}
+
+.bookmark a,
+.bookmark a:visited,
+#bookmark-form label,
+#bookmark-form legend {
+  color: #E8D5C3 !important;
+}
+
+#main li.bookmark,
+#main .bookmark,
+#main .bookmark.blurb,
+#main li.bookmark.blurb,
+#main .bookmark .wrapper,
+#main .bookmark .header {
+  border: 1px solid #765640 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: #30231C !important;
+}
+
+#main .bookmark .meta,
+#main .bookmark .notes,
+#main .bookmark .user,
+#main .bookmark .tags {
+  border-color: #765640 !important;
+  background-color: transparent !important;
+}
+
+#bookmark_form_placement,
+#bookmark_form_placement.wrapper,
+#bookmark_form_placement #bookmark-form,
+#bookmark_form_placement #bookmark-form.post.bookmark,
+#bookmark_form_placement #bookmark-form form {
+  background: #30231C !important;
+  border: 1px solid #765640 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#bookmark_form_placement #bookmark-form h3 {
+  color: #E8D5C3 !important;
+  background: #30231C !important;
+  border-color: #765640 !important;
+}
+
+#main ul.work.navigation.actions li.bookmark,
+#main .work.navigation.actions li.bookmark,
+ul.actions li.bookmark {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+#header .primary {
+  display: flex;
+  align-items: center;
+}
+
+#header .primary li.search {
+  display: flex;
+  align-items: center;
+  margin-left: auto !important;
+  padding: 0 !important;
+}
+
+#header #search {
+  display: flex;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+}
+
+#header #search fieldset,
+#header #search p {
+  display: flex;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#header #search input#site_search {
+  margin: 0 !important;
+  height: 1em !important;
+  vertical-align: middle !important;
+}
+
+.bookmark .tags a.tag,
+.bookmark .freeform.tags a {
+  color: #E8D5C3 !important;
+}
+
+.bookmark .required-tags,
+.bookmark .warnings a,
+.bookmark .warning.tags a {
+  color: #E8D5C3 !important;
+}
+
+.bookmark a,
+.bookmark a:visited {
+  color: #E8D5C3;
+}
+
+.bookmark .heading a,
+.bookmark h4 a {
+  color: #E8D5C3 !important;
+}
+
+.bookmark .byline,
+.bookmark .byline a,
+.bookmark h5 a {
+  color: #E8D5C3 !important;
+}
+
+.bookmark .relationships a.tag,
+.bookmark .relationship a,
+.bookmark dd.relationship.tags a {
+  color: #C49A78 !important;
+}
+
+.bookmark .freeform.tags a,
+.bookmark .tags a.tag {
+  color: #E8D5C3 !important;
+}
+
+.bookmark .required-tags,
+.bookmark .warnings a,
+.bookmark .warning.tags a {
+  color: #E8D5C3 !important;
+}
+
+.bookmark li.relationships a,
+.bookmark .relationships a.tag,
+.bookmark dd.relationship.tags a,
+.bookmark ul.relationships li a,
+.bookmark .relationship a {
+  color: #C49A78 !important;
+  -webkit-text-fill-color: #C49A78 !important;
+}
+
+#main.chapters-show .work.navigation.actions li.subscribe,
+#main.chapters-show .work.navigation.actions li.subscribe form#new_subscription {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#main.chapters-show .work.navigation.actions li.subscribe form#new_subscription input {
+  background: #3A2B23 !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #765640 !important;
+  box-shadow: none !important;
+}
+
+#outer {
+  font-size: 16px;
+}
+
+#header #greeting {
+  position: absolute;
+  bottom: 2.8em;
+  right: 10px;
+  z-index: 10;
+  background: transparent;
+}
+
+#header .primary li.search,
+#header #search,
+#header #search fieldset,
+#header #search p,
+#header form.search {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#header #search input#site_search,
+#header #search .text {
+  background: #30231C !important;
+  border: 1px solid #765640 !important;
+  border-radius: 30px !important;
+  box-shadow: none !important;
+}
+
+#header .primary {
+  border-bottom: 1px solid #8B684F !important;
+  box-shadow: none !important;
+}
