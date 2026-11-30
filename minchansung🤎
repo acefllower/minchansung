@@ -689,10 +689,6 @@ ul.actions li.bookmark {
   box-shadow: none !important;
 }
 
-#outer {
-  font-size: 16px;
-}
-
 #header #greeting {
   position: absolute;
   bottom: 2.8em;
