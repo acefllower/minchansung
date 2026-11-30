@@ -590,6 +590,7 @@ ul.actions li.bookmark {
 #header .primary {
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 #header .primary li.search {
@@ -721,5 +722,181 @@ ul.actions li.bookmark {
 
 #header .primary {
   border-bottom: 1px solid #8B684F !important;
+  box-shadow: none !important;
+}
+
+#header .primary {
+  position: relative;
+  top: -0.2em;
+}
+
+#main input[type="submit"],
+#main input[type="button"],
+#main button,
+#main .kudos,
+#main .favorite,
+#main .share,
+#main .subscribe,
+#main .mark-read,
+#main .mark-unread,
+#main .delete,
+#main a.bookmark,
+#footer input[type="submit"],
+#footer button,
+#footer form.button_to button,
+.actions a,
+.actions button,
+.actions input,
+.actions input[type="submit"],
+.actions li label,
+.action {
+  background-color: #3A2B23 !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #765640 !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+#header .actions a,
+#header .actions button,
+#header .actions input,
+#dashboard .actions a,
+#dashboard .actions button,
+#dashboard .actions input,
+#header .primary a,
+#dashboard a.share,
+#dashboard a.subscribe {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#main .work.navigation.actions li.share,
+#main .work.navigation.actions li.subscribe,
+#main .work.navigation.actions li.share a,
+#main .work.navigation.actions li.subscribe a,
+#main .work.navigation.actions li.share form,
+#main .work.navigation.actions li.subscribe form {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .work.navigation.actions li.share a {
+  background: #3A2B23 !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #765640 !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+#main .work.navigation.actions li.share a {
+  background: #3A2B23 !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #765640 !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+#footer a,
+#footer .heading,
+#footer li,
+#footer span,
+#footer p {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#footer a,
+#footer .heading {
+  color: #E8D5C3 !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+#footer ul.navigation.actions li.module.group,
+#footer ul.navigation.actions li.module.group ul.menu,
+#footer ul.navigation.actions li.module.group ul.menu li,
+#footer ul.navigation.actions li.module.group ul.menu li a,
+#footer ul.navigation.actions li.module.group ul.menu li form,
+#footer ul.navigation.actions li.module.group ul.menu li button {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+#footer ul.navigation.actions li.module.group ul.menu li a {
+  color: #E8D5C3 !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+#header .primary {
+  padding-bottom: 2.5px !important;
+}
+
+#main.system.docs.index .splash .favorite.module.odd {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .work.blurb dl.stats dt.kudos,
+#main .work.blurb dl.stats dd.kudos {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .bookmark dl.stats dt.kudos,
+#main .bookmark dl.stats dd.kudos {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .bookmark .actions li.share,
+#main .bookmark .actions li.share a,
+#main .bookmark .actions li.share form {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .bookmark .actions li.share a {
+  background: #3A2B23 !important;
+  background-color: #3A2B23 !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #765640 !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+}
+
+#main.users-show .user.home .primary.header.module h2.heading::after {
+  content: " 🍂";
+}
+
+#header nav#greeting ul.user.navigation.actions > li.dropdown:first-child > a.dropdown-toggle::after {
+  content: " 🍂";
+}
+
+#main .work dl.stats dt.kudos,
+#main .work dl.stats dd.kudos,
+#main .work dl.stats dt.kudos a,
+#main .work dl.stats dd.kudos a {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
   box-shadow: none !important;
 }
