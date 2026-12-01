@@ -896,3 +896,17 @@ ul.actions li.bookmark {
   outline: none !important;
   box-shadow: none !important;
 }
+
+#main ol.pagination.actions.pagy li.current,
+#main ol.pagination.actions.pagy li.current a,
+#main ol.pagination.actions.pagy li.current span,
+#main ol.pagination.actions.pagy .current,
+#main ol.pagination.actions.pagy .current a,
+#main ol.pagination.actions.pagy .current span {
+  background: #30231C !important;
+  background-color: #30231C !important;
+  color: #E8D5C3 !important;
+  border: 1px solid #765640 !important;
+  -webkit-text-fill-color: #E8D5C3 !important;
+  box-shadow: none !important;
+}
