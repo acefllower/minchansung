@@ -27,10 +27,6 @@
   color: #51443D;
 }
 
-#outer {
-  font-size: 16px;
-}
-
 #inner.wrapper {
   margin: 0em 4%;
 }
