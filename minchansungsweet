@@ -1,0 +1,931 @@
+#header {
+  background-image: url("https://64.media.tumblr.com/262a58974f4f0a1c4577e0b0df5101c1/b69e0ea6edbfe636-cb/s1280x1920/a6c802ea618dbdec70b105b8d5a53dce2bd07fe5.png");
+  background-repeat: no-repeat;
+  background-position: center 0%;
+  background-size: contain;
+}
+
+#header {
+  position: relative;
+}
+
+#header .primary {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 0px;
+}
+
+#outer.wrapper {
+  background: #D8D0C9;
+  background-image: url("https://64.media.tumblr.com/604ef84b41cab663fb0419936deba0ea/b69e0ea6edbfe636-fb/s1280x1920/ef1749af84dac6c73abfd29784a6cec7bf00d8d5.png");
+  background-size: 16% auto;
+  background-repeat: repeat;
+  background-position: center top;
+  color: #51443D;
+}
+
+#outer {
+  font-size: 16px;
+}
+
+#inner.wrapper {
+  margin: 0em 4%;
+}
+
+#main,
+#inner.wrapper,
+.listbox .index,
+.work.own,
+.thread .even {
+  background: #F5F1ED;
+}
+
+#main .heading {
+  color: #51443D !important;
+}
+
+#header .heading {
+  height: 15em;
+  margin-left: 0;
+  position: relative;
+  left: -40px;
+}
+
+#header .primary {
+  background: #E8E0D9;
+}
+
+#header .logo,
+#header .heading sup {
+  visibility: hidden;
+}
+
+#header .heading a {
+  color: #51443D;
+  margin-left: 0;
+}
+
+.event .userstuff {
+  background: #E2D5CB;
+  border: 1px solid #B8A69A;
+}
+
+.filtering .filters #leave_filters {
+  background: transparent !important;
+  color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#main a {
+  color: #51443D;
+}
+
+#greeting a.dropdown-toggle,
+#header .actions a {
+  color: #51443D !important;
+}
+
+#greeting .menu,
+#header .dropdown .menu,
+#header .dropdown:hover a {
+  background: #E8E0D9;
+}
+
+span.submit.actions input.button {
+  display: none;
+}
+
+#greeting img.icon {
+  display: none;
+}
+
+#header #search .text,
+.search [role="tooltip"] {
+  background: #E8E0D9;
+  color: #51443D !important;
+  border: 1px solid #B8A69A;
+}
+
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: #E8E0D9 !important;
+  border: none;
+  color: #51443D;
+}
+
+#header #search .text {
+  width: 5em;
+}
+
+.notice,
+.comment_notice,
+.kudos_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.kudos_error,
+.alert.flash,
+.comment {
+  color: #51443D;
+  background: #E8E0D9;
+  border: none;
+}
+
+.notice a,
+.comment_notice a,
+.kudos_notice a,
+ul.notes a,
+.caution a,
+.error a,
+.comment_error a,
+.kudos_error a,
+.alert.flash a {
+  color: #51443D;
+  font-weight: bold;
+}
+
+.splash .module h3 {
+  color: #51443D;
+  border-bottom: 2px solid #B8A69A;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a,
+.splash .favorite li:nth-of-type(2n+2) a {
+  color: #51443D;
+  background: #E8E0D9;
+}
+
+.splash .favorite li:nth-of-type(2n+1) a:hover,
+.splash .favorite li:nth-of-type(2n+2) a:hover {
+  color: #51443D;
+  font-weight: bold;
+  font-variant: small-caps;
+  background: #D5C7BC;
+}
+
+#footer {
+  background: #E8E0D9;
+  color: #51443D;
+  border-top: 3px solid #B8A69A;
+}
+
+#footer a,
+#footer .heading {
+  color: #51443D;
+}
+
+.actions a,
+.actions a:focus,
+.actions input:focus,
+.action:focus,
+.actions button,
+.actions li input,
+.actions li input[type="submit"],
+input[type="submit"],
+.actions li label,
+ul.navigation.actions li a,
+.action:link,
+.actions a:link {
+  background: #D5C7BC;
+  border: 1px solid #B8A69A;
+  color: #51443D;
+  border-radius: 5px;
+}
+
+.current,
+#dashboard .current {
+  background: #E8E0D9 !important;
+  color: #51443D !important;
+  border-radius: 5px;
+}
+
+#dashboard.own {
+  border-top: 5px solid #B8A69A;
+  border-bottom: 5px solid #B8A69A;
+}
+
+#dashboard a:hover {
+  background: #E8E0D9;
+  color: #51443D !important;
+}
+
+#dashboard a {
+  color: #51443D;
+}
+
+dl.meta {
+  border: 1px solid #B8A69A;
+}
+
+.listbox .index,
+.listbox,
+fieldset fieldset.listbox {
+  background: #E8E0D9;
+}
+
+form dl,
+fieldset,
+fieldset fieldset,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff,
+input,
+select,
+select:focus,
+textarea,
+span.symbol.question,
+.own {
+  background: #E8E0D9 !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A;
+}
+
+.autocomplete li.added,
+.post .meta dd ul li.added,
+label,
+label.required {
+  color: #51443D;
+}
+
+span.delete {
+  background: #E8E0D9;
+}
+
+span.delete a {
+  color: #51443D;
+  font-weight: bold;
+}
+
+.delete a,
+span.delete {
+  box-shadow: -1px -1px 2px rgba(81,68,61,.18);
+}
+
+.ui-sortable li,
+.dynamic form,
+div.dynamic {
+  background: #E8E0D9;
+  border: 1px solid #B8A69A;
+}
+
+.dropdown {
+  background: #E8E0D9;
+}
+
+form.verbose legend,
+.verbose form legend {
+  background: #E8E0D9;
+  color: #51443D;
+}
+
+li.blurb {
+  border: 1px solid #B8A69A;
+}
+
+.draft {
+  background: #E8E0D9;
+  color: #51443D;
+}
+
+#header h2,
+.draft .wrapper {
+  background: #E8E0D9;
+  border: 1px solid #B8A69A;
+}
+
+#stat_chart svg {
+  filter: invert(90%) sepia(80%) brightness(65%) hue-rotate(5deg) saturate(90%);
+}
+
+.reading h4.viewed,
+dl.index dd,
+table,
+th,
+dt.child {
+  background: #E8E0D9;
+}
+
+#modal,
+span.replied {
+  background: #E8E0D9;
+  color: #51443D;
+  border: 2px solid #B8A69A;
+}
+
+.thread .even {
+  background: #D5C7BC;
+}
+
+.unread,
+span.unread {
+  background: #E8E0D9;
+  color: #51443D;
+}
+
+.relationships .tag,
+.work .relationships a.tag,
+dd.relationship.tags a {
+  background: none;
+  color: #B02D35 !important;
+  font-weight: bold;
+}
+
+.blurb h4 a:visited {
+  color: #80685B !important;
+}
+
+#main a:hover {
+  background: #E8E0D9;
+  color: #51443D;
+}
+
+.statistics .index li:nth-of-type(2n) {
+  background: #E8E0D9;
+}
+
+#header #search .text,
+form.search input[type=text],
+form.search input[type=submit],
+.autocomplete div.dropdown ul {
+  background: #E8E0D9 !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A;
+}
+
+h4.heading.byline {
+  background: #E8E0D9;
+  color: #51443D;
+}
+
+#header form.search input[type="submit"] {
+  display: none !important;
+}
+
+#dashboard {
+  border: none !important;
+}
+
+#dashboard,
+#dashboard .primary,
+#dashboard .navigation {
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+#header .actions a:hover,
+#header .actions a:focus,
+#header .dropdown:hover a,
+#header .open a,
+#header .menu,
+#small_login,
+.group.listbox,
+fieldset fieldset.listbox,
+form blockquote.userstuff,
+input:focus,
+textarea:focus,
+li.relationships a,
+.group.listbox .index,
+.dashboard fieldset fieldset.listbox .index,
+#dashboard a:hover,
+th,
+#dashboard .secondary,
+.secondary,
+.work.navigation .download,
+.javascript .work.navigation .download .secondary,
+.thread .even,
+.ui-datepicker tr:hover {
+  background: #E8E0D9;
+}
+
+#header a:visited,
+#header .primary .open a,
+#header .primary .dropdown:hover a,
+#header .primary .dropdown a:focus,
+#header #search input:focus,
+#header #search input:hover,
+#dashboard a,
+#dashboard span,
+#dashboard .current,
+.heading,
+.group .heading,
+.filters dt a:hover {
+  color: #51443D;
+}
+
+body,
+.group,
+.group .group,
+.region,
+.flash,
+fieldset,
+fieldset fieldset ul,
+form dl,
+textarea,
+#main .verbose legend,
+.verbose fieldset,
+.notice,
+ul.notes,
+input,
+textarea,
+table,
+th,
+td:hover,
+tr:hover,
+.symbol .question:hover,
+#modal,
+.ui-sortable li,
+.required .autocomplete,
+.autocomplete .notice,
+.system .intro,
+.comment_error,
+.kudos_error,
+div.dynamic,
+.dynamic form,
+#ui-datepicker-div,
+.ui-datepicker table,
+.annotation {
+  box-shadow: none;
+}
+
+.dashboard > .group {
+  border: none;
+}
+
+.dashboard .group .group {
+  border: 0.1px solid #B8A69A !important;
+}
+
+#header .primary {
+  flex-wrap: wrap;
+}
+
+.filters .expander {
+  color: #51443D !important;
+  font-weight: bold;
+}
+
+a.tag[href*="Bang%20Chan"],
+a.tag[href*="Bang%20Chanhun"] {
+  display: inline-wrap;
+}
+
+a.tag[href*="Bang%20Chan"]::before,
+a.tag[href*="Bang%20Chanhun"]::before {
+  content: "🐺 ";
+}
+
+a.tag[href*="Lee%20Minho"]::before,
+a.tag[href*="Lee%20Know"]::before {
+  content: "🐱 ";
+}
+
+a.tag[href*="Han%20Jisung"]::before,
+a.tag[href*="Han%20-%20Character"]::before {
+  content: "🐿️ ";
+}
+
+.javascript {
+  background: #F5F1ED;
+}
+
+#footer a[href*="skin_id"],
+#footer a[href*="skin"],
+#footer a[href*="default"],
+#footer a[href*="reversi"],
+#footer a[href*="snow"],
+#footer a[href*="low-vision"],
+#footer a[href*="low_vision"] {
+  color: #51443D !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+#footer .module.group form.button_to button,
+#footer .module.group form.button_to button:hover,
+#footer .module.group form.button_to button:focus,
+#footer .module.group form.button_to button:active {
+  color: #51443D !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+.bookmark,
+li.bookmark,
+.bookmark.blurb,
+#bookmark-form,
+#bookmark-form fieldset,
+#bookmark-form .wrapper,
+.bookmark .userstuff,
+.bookmark .meta {
+  background-color: #E8E0D9 !important;
+  border-color: #B8A69A !important;
+  color: #51443D !important;
+  box-shadow: none !important;
+}
+
+.bookmark,
+li.bookmark,
+#bookmark-form,
+#bookmark-form fieldset {
+  outline: none !important;
+}
+
+.bookmark a,
+.bookmark a:visited,
+#bookmark-form label,
+#bookmark-form legend {
+  color: #51443D !important;
+}
+
+#main li.bookmark,
+#main .bookmark,
+#main .bookmark.blurb,
+#main li.bookmark.blurb,
+#main .bookmark .wrapper,
+#main .bookmark .header {
+  border: 1px solid #B8A69A !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-color: #E8E0D9 !important;
+}
+
+#main .bookmark .meta,
+#main .bookmark .notes,
+#main .bookmark .user,
+#main .bookmark .tags {
+  border-color: #B8A69A !important;
+  background-color: transparent !important;
+}
+
+#bookmark_form_placement,
+#bookmark_form_placement.wrapper,
+#bookmark_form_placement #bookmark-form,
+#bookmark_form_placement #bookmark-form.post.bookmark,
+#bookmark_form_placement #bookmark-form form {
+  background: #E8E0D9 !important;
+  border: 1px solid #B8A69A !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#bookmark_form_placement #bookmark-form h3 {
+  color: #51443D !important;
+  background: #E8E0D9 !important;
+  border-color: #B8A69A !important;
+}
+
+#main ul.work.navigation.actions li.bookmark,
+#main .work.navigation.actions li.bookmark,
+ul.actions li.bookmark {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+#header .primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#header .primary li.search {
+  display: flex;
+  align-items: center;
+  margin-left: auto !important;
+  padding: 0 !important;
+}
+
+#header #search {
+  display: flex;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+}
+
+#header #search fieldset,
+#header #search p {
+  display: flex;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#header #search input#site_search {
+  margin: 0 !important;
+  height: 1em !important;
+  vertical-align: middle !important;
+}
+
+.bookmark .tags a.tag,
+.bookmark .freeform.tags a {
+  color: #51443D !important;
+}
+
+.bookmark .required-tags,
+.bookmark .warnings a,
+.bookmark .warning.tags a {
+  color: #51443D !important;
+}
+
+.bookmark a,
+.bookmark a:visited {
+  color: #51443D;
+}
+
+.bookmark .heading a,
+.bookmark h4 a {
+  color: #51443D !important;
+}
+
+.bookmark .byline,
+.bookmark .byline a,
+.bookmark h5 a {
+  color: #51443D !important;
+}
+
+.bookmark .relationships a.tag,
+.bookmark .relationship a,
+.bookmark dd.relationship.tags a {
+  color: #B02D35 !important;
+}
+
+.bookmark .freeform.tags a,
+.bookmark .tags a.tag {
+  color: #51443D !important;
+}
+
+.bookmark .required-tags,
+.bookmark .warnings a,
+.bookmark .warning.tags a {
+  color: #51443D !important;
+}
+
+.bookmark li.relationships a,
+.bookmark .relationships a.tag,
+.bookmark dd.relationship.tags a,
+.bookmark ul.relationships li a,
+.bookmark .relationship a {
+  color: #B02D35 !important;
+  -webkit-text-fill-color: #B02D35 !important;
+}
+
+#main.chapters-show .work.navigation.actions li.subscribe,
+#main.chapters-show .work.navigation.actions li.subscribe form#new_subscription {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#main.chapters-show .work.navigation.actions li.subscribe form#new_subscription input {
+  background: #D5C7BC !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A !important;
+  box-shadow: none !important;
+}
+
+#header #greeting {
+  position: absolute;
+  bottom: 2.8em;
+  right: 10px;
+  z-index: 10;
+  background: transparent;
+}
+
+#header .primary li.search,
+#header #search,
+#header #search fieldset,
+#header #search p,
+#header form.search {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#header #search input#site_search,
+#header #search .text {
+  background: #E8E0D9 !important;
+  border: 1px solid #B8A69A !important;
+  border-radius: 30px !important;
+  box-shadow: none !important;
+}
+
+#header .primary {
+  border-bottom: 1px solid #B8A69A !important;
+  box-shadow: none !important;
+}
+
+#header .primary {
+  position: relative;
+  top: -0.2em;
+}
+
+#main input[type="submit"],
+#main input[type="button"],
+#main button,
+#main .kudos,
+#main .favorite,
+#main .share,
+#main .subscribe,
+#main .mark-read,
+#main .mark-unread,
+#main .delete,
+#main a.bookmark,
+#footer input[type="submit"],
+#footer button,
+#footer form.button_to button,
+.actions a,
+.actions button,
+.actions input,
+.actions input[type="submit"],
+.actions li label,
+.action {
+  background-color: #D5C7BC !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+#header .actions a,
+#header .actions button,
+#header .actions input,
+#dashboard .actions a,
+#dashboard .actions button,
+#dashboard .actions input,
+#header .primary a,
+#dashboard a.share,
+#dashboard a.subscribe {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#main .work.navigation.actions li.share,
+#main .work.navigation.actions li.subscribe,
+#main .work.navigation.actions li.share a,
+#main .work.navigation.actions li.subscribe a,
+#main .work.navigation.actions li.share form,
+#main .work.navigation.actions li.subscribe form {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .work.navigation.actions li.share a {
+  background: #D5C7BC !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+#main .work.navigation.actions li.share a {
+  background: #D5C7BC !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+#footer a,
+#footer .heading,
+#footer li,
+#footer span,
+#footer p {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#footer a,
+#footer .heading {
+  color: #51443D !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+#footer ul.navigation.actions li.module.group,
+#footer ul.navigation.actions li.module.group ul.menu,
+#footer ul.navigation.actions li.module.group ul.menu li,
+#footer ul.navigation.actions li.module.group ul.menu li a,
+#footer ul.navigation.actions li.module.group ul.menu li form,
+#footer ul.navigation.actions li.module.group ul.menu li button {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+#footer ul.navigation.actions li.module.group ul.menu li a {
+  color: #51443D !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+#header .primary {
+  padding-bottom: 2.5px !important;
+}
+
+#main.system.docs.index .splash .favorite.module.odd {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .work.blurb dl.stats dt.kudos,
+#main .work.blurb dl.stats dd.kudos {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .bookmark dl.stats dt.kudos,
+#main .bookmark dl.stats dd.kudos {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .bookmark .actions li.share,
+#main .bookmark .actions li.share a,
+#main .bookmark .actions li.share form {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main .bookmark .actions li.share a {
+  background: #D5C7BC !important;
+  background-color: #D5C7BC !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A !important;
+  border-radius: 5px !important;
+  -webkit-text-fill-color: #51443D !important;
+}
+
+#main.users-show .user.home .primary.header.module h2.heading::after {
+  content: " 🧁";
+}
+
+#header nav#greeting ul.user.navigation.actions > li.dropdown:first-child > a.dropdown-toggle::after {
+  content: " 🧁";
+}
+
+#main .work dl.stats dt.kudos,
+#main .work dl.stats dd.kudos,
+#main .work dl.stats dt.kudos a,
+#main .work dl.stats dd.kudos a {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#main ol.pagination.actions.pagy li.current,
+#main ol.pagination.actions.pagy li.current a,
+#main ol.pagination.actions.pagy li.current span,
+#main ol.pagination.actions.pagy .current,
+#main ol.pagination.actions.pagy .current a,
+#main ol.pagination.actions.pagy .current span {
+  background: #E8E0D9 !important;
+  background-color: #E8E0D9 !important;
+  color: #51443D !important;
+  border: 1px solid #B8A69A !important;
+  -webkit-text-fill-color: #51443D !important;
+  box-shadow: none !important;
+}
+
+#main .news .kudos,
+#main .news dt.kudos,
+#main .news dd.kudos,
+#main .news dt.kudos a,
+#main .news dd.kudos a,
+#main .splash .news .kudos,
+#main .splash .news dt.kudos,
+#main .splash .news dd.kudos {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
